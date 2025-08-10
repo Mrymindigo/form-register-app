@@ -1,17 +1,16 @@
-import { useState } from 'react'
+import React, { Component } from 'react'
 import './App.css'
-import './test.scss'
+import FormRegister from './form/FormRegister'
 
-function App() {
-  const [count, setCount] = useState(0)
 
-  return (
-    <>
-     <h1 className='underline'>starter</h1>
-     <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Enim, nam!</p>
-
-    </>
-  )
+export default class App extends Component {
+  render() {
+    return (
+      <div>
+        <FormRegister />
+      </div>
+    )
+  }
 }
 
-export default App
+

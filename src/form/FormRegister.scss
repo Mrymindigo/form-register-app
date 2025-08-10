@@ -1,0 +1,26 @@
+
+form{
+    box-shadow: 0 20px 30px rgba(0, 0, 0, 0.08);
+    input{
+        padding: .6rem;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+        background-color: rgba(169, 177, 185, 0.47);
+        border-radius: 8px;
+        width: 100%;
+    }
+    span{
+        font-size: 10px;
+        a{
+            &:hover{
+                color: #432dd7;
+            }
+        }
+    }
+    .submitInput{
+        background-color: oklch(60.9% 0.126 221.723);
+        cursor: pointer;
+        &:hover{
+            background-color:  oklch(45% .085 224.283);
+        }
+    }
+}
